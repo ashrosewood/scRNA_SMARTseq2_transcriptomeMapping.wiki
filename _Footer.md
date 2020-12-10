@@ -1,2 +1,4 @@
+This pipeline is for the processing of paired-end plate based single-cell RNA-seq data. Mapping parameters are designed for SMART-seq2 according to [Clark et al, Nature Communications 2018](https://www.nature.com/articles/s41467-018-03149-4). The pipeline takes individual FASTQs for each cell as input and proceeds to trim, map, filter and count the reads. Then using this counts table it produces a Seurat object with the data. Standard outputs include counts tables, metadata files, QC plots, and the Seurat object.
+
 * See the _**Read Processing**_ page for setting up a new project directory.
 * For an overview of the analyses and outputs, please see the _**Overview**_ page. 
