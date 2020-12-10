@@ -2,8 +2,8 @@ Setup a new project
 ---
 ### set up directories 
 ```
-git clone https://github.com/ashrosewood/scNMT_transcriptomeMapping.git
-cd scNMT_transcriptomeMapping
+git clone https://github.com/ashrosewood/scRNA_SMARTseq2_transcriptomeMapping.git
+cd scRNA_SMARTseq2_transcriptomeMapping
 mkdir -p samples/raw
 ```
 ### link your files while changing the name
